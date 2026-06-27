@@ -1,0 +1,28 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+app/dist/
+mobile/.expo/
+mobile/android/
+mobile/ios/
+
+# Environment — fill in .env.local.example instead
+app/.env.local
+app/.env.*.local
+mobile/.env.local
+
+# Firebase
+.firebase/
+
+# EAS
+mobile/google-service-account.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+*.zip
